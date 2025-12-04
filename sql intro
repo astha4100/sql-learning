@@ -1,0 +1,25 @@
+SQL (Structured Query Language) is a standard language for managing and manipulating relational databases.  
+what is data base?
+data bases are like large table or containers that organises the data in organized manner
+eg:
+a database of the univeristy with student_id,student_name,student_phonenumber,gender,groups
+rows-records,
+coloums-fields
+tables have fixed no.of records,fields
+in sql:
+SELCET * FROM table_name
+
+here * means all coloums in the table
+
+SELECT DISTINCT name FROM table_name
+
+here DISTINCT means does not allow dulipicate in the table
+  
+SELECT DISTINCT country FROM sales
+
+condition basics
+
+WHERE is write the conditions like lessthan,greather than, equalsto
+
+SELECT * FROM sales
+WHERE coin = 'AGK'
